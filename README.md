@@ -67,8 +67,8 @@ You can open the image to better understand the architecture and flow of the pro
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
-cd llm
+git clone https://github.com/badrmohamed23/ai-chat-starter.git
+cd ai-chat-starter
 ```
 
 ### 2. Install dependencies
